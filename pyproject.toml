@@ -1,0 +1,14 @@
+[project]
+name = "lqmb-pqc-lab"
+version = "0.1.0"
+description = "LQMB parser, Darwin/XNU metadata, ML-KEM seal, and Qiskit/QuTiP plots"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "matplotlib",
+    "qiskit[visualization]",
+    "qutip",
+]
+
+[project.optional-dependencies]
+pqc = ["liboqs-python"]
