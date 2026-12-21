@@ -18,13 +18,51 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
+
+# Virtual environments
 .venv/
 venv/
 ENV/
 env/
 .env
+.env.*
+!.env.example
+
+# IDE / editor
 .idea/
 .vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project artifacts / sensitive outputs
 *.png
 *.jpg
+*.jpeg
+*.svg
 attestation.json
+*.ips
+*.bin
+*.raw
+*.log
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*.secret
+.credentials
+
+# Coverage / test
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+.mypy_cache/
+.ruff_cache/
