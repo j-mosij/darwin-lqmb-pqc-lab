@@ -5,7 +5,21 @@ LQMB parser, Darwin/XNU metadata, ML-KEM seal, and Qiskit/QuTiP plots.
 PQC telemetry integrity and quantum simulation stay modular rather than fused into a single kernel.
 
 **License:** [CC BY-NC-ND 4.0](LICENSE)  
-**Security:** See [SECURITY.md](SECURITY.md)
+**Notice / Terms:** [NOTICE](NOTICE)  
+**Security:** [SECURITY.md](SECURITY.md)  
+**Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md)
+
+## Important — Forking & Sharing Rules
+
+This repository is protected by **CC BY-NC-ND 4.0** plus project-specific terms in [NOTICE](NOTICE):
+
+- **Attribution required** on any public use or fork.
+- **NoDerivatives** — modified versions may not be publicly distributed.
+- **NonCommercial** — commercial use requires prior written permission.
+- **No transfer of ownership** by forking.
+- Real `.ips` logs, private keys, live attestation data, and secrets must **never** be committed or shared in forks.
+
+Violation may result in DMCA notices and other remedies.
 
 ## Layout
 
@@ -13,7 +27,10 @@ PQC telemetry integrity and quantum simulation stay modular rather than fused in
 darwin-lqmb-pqc-lab/
 ├── README.md
 ├── LICENSE
+├── NOTICE
 ├── SECURITY.md
+├── CONTRIBUTING.md
+├── CODEOWNERS
 ├── pyproject.toml
 ├── .gitignore
 ├── .github/
@@ -49,4 +66,4 @@ pip install liboqs-python
 - Treat untrusted `.ips` files carefully; parse in isolated environments.
 - Attestation and plot outputs can contain derived metadata — do not publish them carelessly.
 - This is research code, not a FIPS-validated crypto module.
-- See [SECURITY.md](SECURITY.md) for vulnerability reporting.
+- See [SECURITY.md](SECURITY.md) for vulnerability reporting and [NOTICE](NOTICE) for sharing rules.

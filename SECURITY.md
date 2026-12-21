@@ -26,6 +26,17 @@ We will acknowledge reports and work on remediation as resources allow.
 - Do not feed untrusted `.ips` files from untrusted sources into production pipelines without additional sanitization and isolation.
 - Generated plots and attestation JSON may contain derived metadata; treat outputs as potentially sensitive.
 
+## Secure Parameters & Artifacts (Fork / Share Rules)
+
+When forking or sharing this repository:
+
+- Never commit real device `.ips` crash logs or telemetry.
+- Never commit private keys, certificates, `.env` files, or live shared secrets.
+- Never publish generated attestation records or plots that contain live or private data.
+- Keep all sensitive parameters outside the public tree.
+
+See [NOTICE](NOTICE) for the full set of license and sharing terms. The NoDerivatives and NonCommercial conditions of CC BY-NC-ND 4.0 apply.
+
 ## Dependency Security
 
 Dependencies are declared in `pyproject.toml`. Prefer installing into isolated virtual environments. Enable Dependabot alerts and review updates before merging.
